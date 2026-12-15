@@ -6,6 +6,7 @@ its date.
 
 ## 2026-12-15
 
+- Training and harvest scripts: reading from an SSD copy, more voice sets, accented voices
 - Android: the activity, manifest and icons; fonts from the APK; sessions pulled over USB
 - App: home cards and search, a text's background sheet, settings, kids and practice polish
 - Texts: closing du'as, Amman Yujib, Sahifa 7, the salaam after prayer, line fixes; the home lists' order
