@@ -6,6 +6,7 @@ its date.
 
 ## 2026-12-15
 
+- Docs: a literature search and a code review by agents, and what to try next
 - Training and harvest scripts: reading from an SSD copy, more voice sets, accented voices
 - Android: the activity, manifest and icons; fonts from the APK; sessions pulled over USB
 - App: home cards and search, a text's background sheet, settings, kids and practice polish
