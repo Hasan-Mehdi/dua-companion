@@ -4,6 +4,10 @@ Every commit to Dua Companion's private source repository, newest first: the tit
 source repository's `scripts/sync_showcase.py`, which makes one commit here for each one there, with
 its date.
 
+## 2026-12-15
+
+- Engine: stock phrases and repeated lines, naming by look-back, a decoder that notices a faint reader
+
 ## 2026-11-06
 
 - Public showcase: commit titles copied to Hasan-Mehdi/dua-companion
