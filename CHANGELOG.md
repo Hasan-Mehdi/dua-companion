@@ -6,6 +6,7 @@ its date.
 
 ## 2026-12-15
 
+- Texts: closing du'as, Amman Yujib, Sahifa 7, the salaam after prayer, line fixes; the home lists' order
 - Engine: stock phrases and repeated lines, naming by look-back, a decoder that notices a faint reader
 
 ## 2026-11-06
