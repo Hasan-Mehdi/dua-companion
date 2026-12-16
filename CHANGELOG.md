@@ -4,6 +4,10 @@ Every commit to Dua Companion's private source repository, newest first: the tit
 source repository's `scripts/sync_showcase.py`, which makes one commit here for each one there, with
 its date.
 
+## 2026-12-16
+
+- Server: limits on the ear socket and uploads, a host secret for rooms, local listening by default
+
 ## 2026-12-15
 
 - Docs: a literature search and a code review by agents, and what to try next
