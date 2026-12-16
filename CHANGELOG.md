@@ -6,6 +6,7 @@ its date.
 
 ## 2026-12-16
 
+- Phone tracker: the predict step and the alignment about seven times faster, outputs unchanged
 - Page: search every second only while speech is fresh; rooms keep their secret; session audio no longer piles up
 - Server: limits on the ear socket and uploads, a host secret for rooms, local listening by default
 
