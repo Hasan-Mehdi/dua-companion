@@ -6,6 +6,7 @@ its date.
 
 ## 2026-12-16
 
+- Bench: word within one and within half a second, the delay to a word's highlight; hooks for trials
 - Letter-model trainer: a gentler continuation, the teacher's weight, validation on held-out reciters; a tlog set
 - Android: parity at the page's real steps, the letter model keeps its context after a failed run, no USB inspection
 - Phone tracker: the predict step and the alignment about seven times faster, outputs unchanged
