@@ -6,6 +6,7 @@ its date.
 
 ## 2026-12-16
 
+- Docs: the faint-reader change measured again on other ordinary readers, with correct word times
 - Docs: the page's search measured at last, and a night of agents' trials, checks and fixes
 - Bench: word within one and within half a second, the delay to a word's highlight; hooks for trials
 - Letter-model trainer: a gentler continuation, the teacher's weight, validation on held-out reciters; a tlog set
