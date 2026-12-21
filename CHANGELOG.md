@@ -4,6 +4,10 @@ Every commit to Dua Companion's private source repository, newest first: the tit
 source repository's `scripts/sync_showcase.py`, which makes one commit here for each one there, with
 its date.
 
+## 2026-12-21
+
+- Sayings finished before a du'a is named: a count from the letter frames, in Python and JavaScript
+
 ## 2026-12-20
 
 - Docs: the layout tour moves from CLAUDE.md to docs/layout.md; a fast check script and blocked git commands for Claude Code
