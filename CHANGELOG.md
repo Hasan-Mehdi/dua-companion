@@ -6,6 +6,7 @@ its date.
 
 ## 2026-12-21
 
+- Page: a counter under lines and passages said several times; a Tonight card every night; fixes ahead of a store build
 - Sayings finished before a du'a is named: a count from the letter frames, in Python and JavaScript
 
 ## 2026-12-20
