@@ -6,6 +6,7 @@ its date.
 
 ## 2026-12-24
 
+- Texts: a second audit's corrections, three texts for the Nights of Qadr, the a'mal as programmes, Arabic names and notes
 - Server: an idle or stalled connection ends quietly on Python 3.10 too
 
 ## 2026-12-21
