@@ -1,4 +1,4 @@
-<h1 align="center">Dua Companion</h1>
+<h1 align="center">Najwa: Du'a Companion</h1>
 
 <p align="center">
   <b>Recognizes which du'a is being recited and follows it line by line and word by word, live, on a phone.</b><br>
@@ -22,7 +22,7 @@
 
 ## What it does
 
-- **Names the du'a** from anywhere in a recitation: 549 du'as, ziyarat, munajat, the surahs of the
+- **Names the du'a** from anywhere in a recitation: 555 du'as, ziyarat, munajat, the surahs of the
   a'mal, a ruqyah and the adhan; 94% of the time within 10 s of the first words no other text shares
 - **Follows the line and the word**, with Arabic, transliteration and English side by side
 - **Keeps up with real reading:** pauses, repeated lines, going back, skipping, talk or a salawat
@@ -70,7 +70,7 @@ many du'as open with words other texts have too.
 
 ![A few heard words are matched against every text; each new word rules texts out, 522 down to 106; a tracker weighs what is left until Du’a Kumayl reaches 100% and the app opens it](media/how.gif)
 
-<sub>From the [explainer film](https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4), made when the library had 522 texts. It has 549 now.</sub>
+<sub>From the [explainer film](https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4), made when the library had 522 texts. It has 555 now.</sub>
 
 - **Whisper finds the du'a.** Its transcript is matched against every word of every text, and an
   HMM tracker turns the matches and the reader's pace into a probability for each du'a and line.
