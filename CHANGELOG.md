@@ -4,6 +4,10 @@ Every commit to Dua Companion's private source repository, newest first: the tit
 source repository's `scripts/sync_showcase.py`, which makes one commit here for each one there, with
 its date.
 
+## 2026-12-24
+
+- Server: an idle or stalled connection ends quietly on Python 3.10 too
+
 ## 2026-12-21
 
 - Docs: Tilawa v3's model tried as the stream decoder's ear; the stop check runs only when mirrored files change
