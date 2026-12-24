@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <img src="media/app.gif" width="360" alt="The app opens on its gold star, a tap starts it listening, and about four seconds later it names Dua Kumayl and follows it word by word, with the transliteration and English under the line being recited">
-  <br><sub>Open it, tap and recite. It names Dua Kumayl about 4 seconds in, then follows it word by word.<br>The recitation is a congregation at KSIJ, Dar es Salaam, played through the real page at the phone’s speed.</sub>
+  <img src="media/app.gif" width="360" alt="The app opens on its gold star and a tap starts it listening. It asks: Is it Hadith Kisa, Dua Nudbah or an Eid al-Mubahila text? Three seconds later it settles on Hadith Kisa and follows it word by word, with the transliteration and English under the line being recited">
+  <br><sub>The verse being recited is in three of the texts, so the app offers all three. When the next line starts, it settles on Hadith Kisa and follows it word by word.<br>Recited by Hussein Ghareeb (<a href="https://www.duaplayer.org">DuaPlayer</a>), played through the real page at the phone’s speed.</sub>
 </p>
 
 <p align="center">
