@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4"><b>Watch the narrated explainer</b></a> (7:58) ·
+  <a href="https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4"><b>Watch the narrated explainer</b></a> (8:36) ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
