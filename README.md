@@ -6,15 +6,15 @@
 </p>
 
 <p align="center">
-  <img src="media/demo.gif" width="800" alt="The app on a phone names Dua Tawassul mid-recitation and follows it word by word. Beside it the recording flows out of the phone: a gold box marks the 6 seconds Whisper last read, with what it heard above; a pale box marks the newest tenth of a second the letter model hears, inside the 3 seconds it remembers, with the letters it heard written out below">
-  <br><sub>Dua Tawassul recited by Hussein Ghareeb (<a href="https://www.duaplayer.org">DuaPlayer</a>), a voice held out of training, through the real page at a phone's speed. Gold: the last 6 s Whisper read and what it heard; it names the du'a. White: the tenth of a second the letter model hears at each step, inside the 3 s it remembers, and the letters it heard; they move the highlight.</sub>
+  <img src="media/demo.gif" width="800" alt="The app on a phone names Dua Tawassul mid-recitation and follows it word by word. Beside it the recording flows out of the phone: a gold box marks the 6 seconds Whisper last read, with what it heard above; a pale box marks the newest sound the letter model hears, inside the 3 seconds it remembers, with the letters it heard written out below">
+  <br><sub>Dua Tawassul recited by Hussein Ghareeb (<a href="https://www.duaplayer.org">DuaPlayer</a>), a voice held out of training, through the real page at the speed the Android app runs on a Galaxy Z Flip 6. Gold: the last 6 s Whisper read and what it heard; it names the du'a. White: the new sound the letter model hears at each step, 0.1 to 0.5 s of it, inside the 3 s it remembers, and the letters it heard; they move the highlight.</sub>
 </p>
 
 <p align="center">
-  <img src="media/home.png" width="160" alt="Home: the seal to tap and begin reciting, and cards for tonight's du'as, favourites, du'as, ziyarat and more">
+  <img src="media/home.png" width="160" alt="Home: the gold star to tap and begin reciting, with buttons for the day's du'as and favourites, and cards for du'as, ziyarat and more">
   <img src="media/following.png" width="160" alt="Following Dua Tawassul: the line being recited in large Arabic with its transliteration and English, the word being said highlighted">
   <img src="media/settings.png" width="160" alt="Settings: a live example line, four Arabic typefaces, text size, translation and transliteration switches">
-  <img src="media/kids-home.png" width="160" alt="Kids mode home: a lantern with a face over a town at night, and Dua Kumayl for tonight">
+  <img src="media/kids-home.png" width="160" alt="Kids mode home: a lantern with a face hanging over a town at night, a pink start button, and the same cards in bright colours">
   <img src="media/kids-following.png" width="160" alt="Kids mode following Dua Kumayl: the line on a card, the word being said in a yellow box">
 </p>
 
