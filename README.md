@@ -11,11 +11,8 @@
 </p>
 
 <p align="center">
-  <img src="media/home.png" width="160" alt="Home: the gold star to tap and begin reciting, with buttons for the day's du'as and favourites, and cards for du'as, ziyarat and more">
-  <img src="media/following.png" width="160" alt="Following Dua Tawassul: the line being recited in large Arabic with its transliteration and English, the word being said highlighted">
-  <img src="media/settings.png" width="160" alt="Settings: a live example line, four Arabic typefaces, text size, translation and transliteration switches">
-  <img src="media/kids-home.png" width="160" alt="Kids mode home: a lantern with a face hanging over a town at night, a pink start button, and the same cards in bright colours">
-  <img src="media/kids-following.png" width="160" alt="Kids mode following Dua Kumayl: the line on a card, the word being said in a yellow box">
+  <img src="media/app.gif" width="800" alt="The app following Dua Kumayl word by word in its dark, light and kids looks">
+  <br><sub>The app’s dark, light and kids looks, stepped through Dua Kumayl.</sub>
 </p>
 
 <p align="center">
@@ -71,17 +68,9 @@ many du'as open with words other texts have too.
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A(["recitation"]) -- "last 6 s,<br/>every 1-2 s" --> B["<b>Whisper</b><br/>fine-tuned<br/>whisper-base"]
-    B --> C["<b>Align</b><br/>against all 549 texts<br/>150,558 words in ~3 ms"]
-    C --> D["<b>HMM tracker</b><br/>which du'a,<br/>which line"]
-    D --> E(["du'a · line · word"])
-    A -- "new audio,<br/>every 0.1 s" --> F["<b>CTC model</b><br/>letters every 20 ms"]
-    F --> G["<b>Stream decoder</b><br/>reading moves<br/>over the whole du'a"]
-    D -- "du'a, line<br/>probabilities" --> G
-    G --> E
-```
+![A few heard words are matched against every text; each new word rules texts out, 522 down to 106; a tracker weighs what is left until Du’a Kumayl reaches 100% and the app opens it](media/how.gif)
+
+<sub>From the [explainer film](https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4), made when the library had 522 texts. It has 549 now.</sub>
 
 - **Whisper finds the du'a.** Its transcript is matched against every word of every text, and an
   HMM tracker turns the matches and the reader's pace into a probability for each du'a and line.
