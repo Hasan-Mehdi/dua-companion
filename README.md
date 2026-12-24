@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://hasan-mehdi.github.io/najwa/media/explainer.mp4"><b>Watch the narrated explainer</b></a> (7:58) ·
+  <a href="https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4"><b>Watch the narrated explainer</b></a> (7:58) ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
@@ -102,8 +102,7 @@ the explainer
 ## Status
 
 In active development. The source is private; this repository shows the project and its
-[changelog](CHANGELOG.md), one line for every commit to the source, with its date. The repository
-still uses the project's first name, Najwa.
+[changelog](CHANGELOG.md), one line for every commit to the source, with its date.
 
 ## Acknowledgements
 
