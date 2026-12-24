@@ -6,6 +6,7 @@ its date.
 
 ## 2026-12-24
 
+- Docs: the store release's papers, the majlis and gathering measurements, the explainer and the demo with today's app
 - App: the letter model for gatherings, a layout for the phone on its side, light and Arabic, the calendar, and a store build
 - Texts: a second audit's corrections, three texts for the Nights of Qadr, the a'mal as programmes, Arabic names and notes
 - Server: an idle or stalled connection ends quietly on Python 3.10 too
