@@ -1,4 +1,4 @@
-<h1 align="center">Najwa نجوى</h1>
+<h1 align="center">Dua Companion</h1>
 
 <p align="center">
   <b>Recognizes which du'a is being recited and follows it line by line and word by word, live, on a phone.</b><br>
@@ -39,10 +39,10 @@
 
 ## Results
 
-A scenario bench plays voices held out of training through 24 ways people read (pauses, repeats,
-going back, talk between lines, a big hall, a distant phone…) and scores what the page shows. Test
-voices, the page as of 2026-10-07, at a phone's real pace (Whisper every 2 s and shown 1.8 s late,
-as on a Galaxy Z Flip 6): 617 items, 22 h, 55 voices.
+A scenario bench plays recordings through 24 ways people read (pauses, repeats, going back, talk
+between lines, a big hall, a distant phone…) and scores what the page shows. This is the page as of
+2026-10-07, at a phone's real pace (Whisper every 2 s and shown 1.8 s late, as on a Galaxy Z
+Flip 6): 617 items, 22 h, 55 voices.
 
 | voices | on the line | on the word | du'a named ≤10 s\* | jumps per 10 min | wrong du'a shown |
 |---|---:|---:|---:|---:|---:|
@@ -56,6 +56,9 @@ as on a Galaxy Z Flip 6): 617 items, 22 h, 55 voices.
 \* Timed from the first words no other text shares. From the start of reading it's 90% (studio 75%):
 many du'as open with words other texts have too.
 
+- **Not every voice is new to the models:** 1.3% of the test time turned out to be recordings used in
+  training, and about 20% comes from uploaders who have some recording in training. The studio
+  reciters and du'a nights have no training recordings.
 - **Read straight through:** 94% on the line, 81% on the word, 0.15 jumps per 10 minutes.
 - **Weakest:** a phone far from the reader (85% on the line), a big hall (88%), readers who jump
   around the du'a (76%), and du'as the app doesn't have, which are shown as one it does about a
@@ -99,7 +102,8 @@ the explainer
 ## Status
 
 In active development. The source is private; this repository shows the project and its
-[changelog](CHANGELOG.md), one line for every commit to the source, with its date.
+[changelog](CHANGELOG.md), one line for every commit to the source, with its date. The repository
+still uses the project's first name, Najwa.
 
 ## Acknowledgements
 
