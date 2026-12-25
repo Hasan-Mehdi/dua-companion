@@ -1,563 +1,612 @@
 1
-00:00:04,000 --> 00:00:07,245
+00:00:08,850 --> 00:00:12,095
 This phone was never
 told which du'a this is.
 
 2
-00:00:07,245 --> 00:00:13,757
-It worked it out from the words, out of
-522 texts, and now it follows the recitation,
+00:00:12,095 --> 00:00:16,400
+It worked it out from the words,
+out of more than 550 texts,
 
 3
-00:00:13,757 --> 00:00:16,425
+00:00:16,400 --> 00:00:21,449
+and now it follows the recitation,
 line by line, word by word.
 
 4
-00:00:19,767 --> 00:00:22,285
+00:00:23,717 --> 00:00:26,235
 You've probably used Shazam.
 
 5
-00:00:22,285 --> 00:00:27,656
+00:00:26,235 --> 00:00:31,606
 Hold your phone up to a song in a cafe, and
 a few seconds later it tells you its name.
 
 6
-00:00:27,656 --> 00:00:32,122
+00:00:31,606 --> 00:00:36,072
 It turns those seconds of sound into
 a picture of frequencies over time,
 
 7
-00:00:32,122 --> 00:00:34,855
+00:00:36,072 --> 00:00:38,805
 and keeps only the brightest points.
 
 8
-00:00:34,855 --> 00:00:39,752
+00:00:38,805 --> 00:00:43,702
 Pairs of points become short codes,
 looked up among millions of songs.
 
 9
-00:00:39,752 --> 00:00:43,474
-The song whose codes all line
-up at the same moment wins.
+00:00:43,702 --> 00:00:45,992
+A code or two turns up in plenty of them;
 
 10
-00:00:43,483 --> 00:00:46,331
-But those points belong to one recording.
+00:00:45,992 --> 00:00:49,386
+only in the right one do
+they all line up in time.
 
 11
-00:00:46,331 --> 00:00:50,084
+00:00:49,400 --> 00:00:52,248
+But those points belong to one recording.
+
+12
+00:00:52,248 --> 00:00:56,001
 Another reciter, another room,
 and they change completely.
 
-12
-00:00:50,084 --> 00:00:53,128
+13
+00:00:56,001 --> 00:00:59,045
 What every recitation shares is the words.
 
-13
-00:00:53,133 --> 00:00:57,749
+14
+00:00:59,050 --> 00:01:03,666
 Tarteel is an app for reciting the
 Quran, and it listens for the words.
 
-14
-00:00:57,749 --> 00:01:01,420
+15
+00:01:03,666 --> 00:01:07,337
 You recite; speech recognition
 writes down what you said;
 
-15
-00:01:01,420 --> 00:01:07,088
+16
+00:01:07,337 --> 00:01:13,004
 that text is searched across the Quran to find
 the surah and the ayah; and from then on,
 
-16
-00:01:07,088 --> 00:01:09,777
+17
+00:01:13,004 --> 00:01:15,694
 each word lights up as you say it.
 
-17
-00:01:09,777 --> 00:01:13,379
+18
+00:01:15,694 --> 00:01:19,295
 Hide the page, and the words
 appear only as you recite them,
 
-18
-00:01:13,379 --> 00:01:16,019
+19
+00:01:19,295 --> 00:01:21,936
 and it can mark a word you missed.
 
-19
-00:01:16,033 --> 00:01:21,885
-Its founders started with an earlier app
-that used a phone's own speech recognition.
-
 20
-00:01:21,885 --> 00:01:24,036
-That was good enough to find an ayah,
+00:01:21,950 --> 00:01:26,146
+An earlier app by its founders used
+a phone's own speech recognition,
 
 21
-00:01:24,036 --> 00:01:28,371
-but it made more mistakes than the
+00:01:26,146 --> 00:01:30,599
+which made more mistakes than the
 reciters it was meant to check.
 
 22
-00:01:28,371 --> 00:01:34,192
+00:01:30,599 --> 00:01:36,420
 So they crowdsourced recordings, curated
 more than 75,000 minutes of recitation,
 
 23
-00:01:34,192 --> 00:01:37,020
+00:01:36,420 --> 00:01:39,248
 and trained models of their own.
 
 24
-00:01:37,020 --> 00:01:42,109
+00:01:39,248 --> 00:01:44,337
 They published small ones too, and one
 of those is where our phone model began.
 
 25
-00:01:42,117 --> 00:01:46,358
+00:01:44,350 --> 00:01:48,591
 From Shazam: search everything at
 once, from anywhere in a recording,
 
 26
-00:01:46,358 --> 00:01:49,563
+00:01:48,591 --> 00:01:51,796
 and trust only matches that line up in time.
 
 27
-00:01:49,563 --> 00:01:53,133
+00:01:51,796 --> 00:01:55,366
 From Tarteel: listen for
 the words, and follow them.
 
 28
-00:01:53,133 --> 00:01:58,023
+00:01:55,366 --> 00:02:00,256
 Du'as add their own problems: many texts
 share the same phrases, and people pause,
 
 29
-00:01:58,023 --> 00:02:00,472
+00:02:00,256 --> 00:02:02,705
 go back and talk between lines.
 
 30
-00:02:00,483 --> 00:02:02,859
+00:02:04,233 --> 00:02:06,609
 The data comes in three kinds.
 
 31
-00:02:02,859 --> 00:02:10,716
-The texts: 522 du'as, ziyarat and
-munajat, about 140,000 words.
+00:02:06,609 --> 00:02:14,802
+The texts: more than 550 du'as, ziyarat,
+munajat and surahs, about 150,000 words.
 
 32
-00:02:10,716 --> 00:02:14,101
+00:02:14,802 --> 00:02:18,187
 Recitations: DuaPlayer's are
 timed line by line by hand,
 
 33
-00:02:14,101 --> 00:02:17,904
+00:02:18,187 --> 00:02:21,990
 so they are the ruler
 everything is measured against.
 
 34
-00:02:17,917 --> 00:02:22,205
+00:02:22,000 --> 00:02:26,289
 For more voices, we searched
 YouTube, Shiavoice, Aparat,
 
 35
-00:02:22,205 --> 00:02:27,607
+00:02:26,289 --> 00:02:31,690
 SoundCloud and the Internet Archive
 for every text: 5,800 hours.
 
 36
-00:02:27,607 --> 00:02:33,758
+00:02:31,690 --> 00:02:37,842
 A large letter model listened to every file,
 found which text and which line it was,
 
 37
-00:02:33,758 --> 00:02:39,851
+00:02:37,842 --> 00:02:43,934
 and kept only the lines that fit: about
 1,400 hours, in about 3,500 voices.
 
 38
-00:02:39,867 --> 00:02:45,226
+00:02:43,950 --> 00:02:49,268
 And ordinary voices, because reciters
 aren't the people holding the phone:
 
 39
-00:02:45,226 --> 00:02:48,558
+00:02:49,268 --> 00:02:52,574
 crowd-sourced recitations,
 and synthetic ones,
 
 40
-00:02:48,558 --> 00:02:53,549
+00:02:52,574 --> 00:02:57,530
 a voice-cloning model reading
 du'as in 312 volunteers' voices.
 
 41
-00:02:53,549 --> 00:02:56,299
+00:02:57,530 --> 00:03:00,281
 Test voices were removed
 by name and by sound,
 
 42
-00:02:56,299 --> 00:03:00,008
+00:03:00,281 --> 00:03:03,990
 so the results are on voices
 the models never heard.
 
 43
-00:03:00,767 --> 00:03:03,796
+00:03:04,750 --> 00:03:07,779
 Two models listen at
 once, each with one job.
 
 44
-00:03:03,796 --> 00:03:06,321
+00:03:07,779 --> 00:03:10,304
 Both read the same picture of sound.
 
 45
-00:03:06,333 --> 00:03:09,838
+00:03:11,567 --> 00:03:15,072
 The first is Whisper,
 OpenAI's speech recogniser.
 
 46
-00:03:09,838 --> 00:03:12,250
+00:03:15,072 --> 00:03:17,484
 One half listens, the other writes.
 
 47
-00:03:12,250 --> 00:03:15,827
+00:03:17,484 --> 00:03:21,061
 It reads the last 6 seconds
 and writes down the words.
 
 48
-00:03:15,827 --> 00:03:22,857
+00:03:21,061 --> 00:03:28,054
 On the phone it's Whisper-base, 74 million
-parameters, grown from Tarteel's Quran model;
+parameters, grown from Tarteel's Quran model.
 
 49
-00:03:22,857 --> 00:03:26,892
-on the server, large-v3-turbo, 809 million.
-
-50
-00:03:26,900 --> 00:03:28,867
+00:03:28,067 --> 00:03:30,034
 The second is a letter model.
 
-51
-00:03:28,867 --> 00:03:34,630
+50
+00:03:30,034 --> 00:03:35,797
 Fifty times a second, it answers one question:
 which letter is being said now, or none.
 
+51
+00:03:35,797 --> 00:03:40,825
+A letter shows for a frame or two, however
+long it's drawn out; the rest are blanks,
+
 52
-00:03:34,630 --> 00:03:39,911
-A drawn-out word is one letter held over
-many frames; a pause is all blanks.
+00:03:40,825 --> 00:03:43,360
+and a pause is nothing but blanks.
 
 53
-00:03:39,911 --> 00:03:44,310
+00:03:43,360 --> 00:03:47,758
 It's Whisper-base's listening half,
 with one layer onto the alphabet:
 
 54
-00:03:44,310 --> 00:03:46,312
+00:03:47,758 --> 00:03:49,761
 20 million parameters.
 
 55
-00:03:46,317 --> 00:03:50,965
+00:03:49,767 --> 00:03:54,415
 Whisper was fine-tuned on du'a windows
 labelled with the du'a's own text,
 
 56
-00:03:50,965 --> 00:03:53,376
+00:03:54,415 --> 00:03:56,826
 never a machine's guess at it.
 
 57
-00:03:53,376 --> 00:03:59,073
+00:03:56,826 --> 00:04:02,523
 Every window was altered on the way in: faster,
 slower, a deeper or higher voice, noise,
 
 58
-00:03:59,073 --> 00:04:03,282
+00:04:02,523 --> 00:04:06,732
 an echoing room, a hall through
 loudspeakers with people talking,
 
 59
-00:04:03,282 --> 00:04:06,148
+00:04:06,732 --> 00:04:09,598
 stripes of the picture blanked out.
 
 60
-00:04:06,150 --> 00:04:11,873
-Then each small model learnt from a big
-one: the phone's Whisper from the server's,
+00:04:09,600 --> 00:04:12,532
+Then each small model learnt from a big one.
 
 61
-00:04:11,873 --> 00:04:15,528
-hearing a noisy copy of what
-the big one hears clean;
+00:04:12,532 --> 00:04:17,407
+The phone's Whisper learnt from
+large-v3-turbo, eleven times its size,
 
 62
-00:04:15,528 --> 00:04:19,920
-the letter model from a
-300-million-parameter wav2vec2.
+00:04:17,407 --> 00:04:22,351
+hearing a noisy copy of what the big
+one hears clean; the letter model,
 
 63
-00:04:20,567 --> 00:04:22,412
-Now, recognition.
+00:04:22,351 --> 00:04:25,597
+from a 300-million-parameter wav2vec2.
 
 64
-00:04:22,412 --> 00:04:26,504
-Every second or two, Whisper
-writes down the last 6 seconds.
+00:04:26,233 --> 00:04:28,078
+Now, recognition.
 
 65
-00:04:26,504 --> 00:04:28,192
-Here, it hears this.
+00:04:28,078 --> 00:04:33,717
+Until the du'a is named, Whisper writes
+down the last 6 seconds, every second.
 
 66
-00:04:35,667 --> 00:04:40,534
-The vowel marks and the spaces are
-dropped, leaving a string of letters.
+00:04:33,717 --> 00:04:35,501
+Here is what it writes.
 
 67
-00:04:40,550 --> 00:04:44,450
-That string is slid along
-every word of all 522 texts:
+00:04:42,983 --> 00:04:47,297
+The spaces are dropped, and the
+different forms of a letter become one,
 
 68
-00:04:44,450 --> 00:04:49,501
-how many letters would have to
-change for it to end right here?
+00:04:47,297 --> 00:04:49,294
+leaving a plain string.
 
 69
-00:04:49,501 --> 00:04:52,886
+00:04:49,300 --> 00:04:51,879
+That string is slid along every text.
+
+70
+00:04:51,879 --> 00:04:56,950
+At each word: how many letters would
+have to change for it to end right here?
+
+71
+00:04:56,950 --> 00:05:01,551
+At the opening of Du'a Iftitah,
+four; in this line of Kumayl, none.
+
+72
+00:05:01,551 --> 00:05:04,699
 A trick by Gene Myers works
 on 64 letters at once,
 
-70
-00:04:52,886 --> 00:04:56,736
-so the whole library takes
-about 3 milliseconds.
-
-71
-00:04:57,383 --> 00:04:59,508
-One window isn't enough.
-
-72
-00:04:59,508 --> 00:05:00,738
-Allāhumma
-
 73
-00:05:00,738 --> 00:05:03,635
-is in 412 of the texts,
+00:05:04,699 --> 00:05:08,887
+so the whole library takes
+about a hundredth of a second.
 
 74
-00:05:03,635 --> 00:05:05,545
-Allāhumma innī asʾaluka
+00:05:08,900 --> 00:05:11,025
+One window isn't enough.
 
 75
-00:05:05,545 --> 00:05:07,265
-in 106.
+00:05:11,025 --> 00:05:12,255
+Allāhumma
 
 76
-00:05:07,265 --> 00:05:10,803
-And since the matching
-forgives a few wrong letters,
+00:05:12,255 --> 00:05:15,044
+is in more than 400 of the texts,
 
 77
-00:05:10,803 --> 00:05:13,389
-for a second Du'a Jawshan Kabir leads:
+00:05:15,044 --> 00:05:16,954
+Allāhumma innī asʾaluka
 
 78
-00:05:13,389 --> 00:05:17,390
-its hundred sections open
-with almost these words.
+00:05:16,954 --> 00:05:18,830
+in 111.
 
 79
-00:05:17,400 --> 00:05:21,298
-So a tracker keeps a probability
-on every word of every du'a,
+00:05:18,830 --> 00:05:21,949
+When nothing more has been
+said, Du'a Baha leads:
 
 80
-00:05:21,298 --> 00:05:25,952
-the way a map keeps your GPS dot
-on roads you could have reached.
+00:05:21,949 --> 00:05:25,604
+most of its lines open
+with exactly these words.
 
 81
-00:05:25,952 --> 00:05:31,177
+00:05:25,617 --> 00:05:29,674
+A map keeps your GPS dot on the
+roads you could have reached.
+
+82
+00:05:29,674 --> 00:05:32,074
+The tracker does the same with words:
+
+83
+00:05:32,074 --> 00:05:35,884
+it keeps a probability on
+every word of every du'a.
+
+84
+00:05:35,884 --> 00:05:41,109
 Each update moves them on at the reader's
 pace, then weighs them by the matches.
 
-82
-00:05:31,177 --> 00:05:37,365
-With the next window only Kumayl fits, and
-once a du'a holds 70%, its name is shown.
+85
+00:05:41,109 --> 00:05:42,562
+One word more,
 
-83
-00:05:43,333 --> 00:05:48,617
+86
+00:05:42,562 --> 00:05:43,932
+biraḥmatika
+
+87
+00:05:43,932 --> 00:05:46,592
+and Kumayl holds 84%.
+
+88
+00:05:46,592 --> 00:05:49,113
+Past 70%, its name is shown.
+
+89
+00:06:04,050 --> 00:06:09,333
 That's Shazam's idea, matches that line up
 in time, applied to words as Tarteel does:
 
-84
-00:05:48,617 --> 00:05:52,262
+90
+00:06:09,333 --> 00:06:12,979
 it needs no copy of the
 recording, only the text.
 
-85
-00:05:52,267 --> 00:05:57,832
-On a test bench of voices held out of
-training, read every way people read,
-
-86
-00:05:57,832 --> 00:06:03,249
-the phone is on the right line 91% of
-the time and on the right word 76%,
-
-87
-00:06:03,249 --> 00:06:06,885
-and names the du'a within
-10 seconds of its first
-
-88
-00:06:06,885 --> 00:06:10,676
-words no other text shares 94% of the time.
-
-89
-00:06:13,950 --> 00:06:19,288
-It's weakest far from the phone, in a big
-hall, and with du'as it doesn't have.
-
-90
-00:06:19,288 --> 00:06:24,112
-For halls, we built a masjid in software:
-a PA, loudspeakers in measured rooms,
-
 91
-00:06:24,112 --> 00:06:25,528
-people talking.
+00:06:13,550 --> 00:06:19,471
+On a test bench of voices it never trained
+on, reading straight through, going back,
 
 92
-00:06:25,528 --> 00:06:29,291
-The phone went from 55%
-to 67% on the line there,
+00:06:19,471 --> 00:06:24,335
+skipping and pausing, the phone is
+on the right line 92% of the time,
 
 93
-00:06:29,291 --> 00:06:35,114
-most of it from training in simulated
-halls; the server reaches 81%.
+00:06:24,335 --> 00:06:26,668
+and on the right word 78%.
 
 94
-00:06:35,750 --> 00:06:38,940
+00:06:26,668 --> 00:06:28,111
+And 96% of the time,
+
+95
+00:06:28,111 --> 00:06:33,976
+it names the du'a within 10 seconds
+of the first words no other text has.
+
+96
+00:06:33,983 --> 00:06:39,279
+It's weakest when someone jumps around
+a text, and with du'as it doesn't have.
+
+97
+00:06:39,279 --> 00:06:43,940
+A real evening showed another gap:
+about 80 people, coughs and children,
+
+98
+00:06:43,940 --> 00:06:46,576
+and a reciter with no microphone.
+
+99
+00:06:46,576 --> 00:06:52,793
+So the letter model trained on, with coughs,
+children and talk laid over the recitation.
+
+100
+00:06:52,793 --> 00:06:55,491
+Given that evening's recording again,
+
+101
+00:06:55,491 --> 00:07:01,471
+the earlier model kept the highlight within
+a line of the reciter 84% of the time;
+
+102
+00:07:01,471 --> 00:07:03,310
+the new one, 92%.
+
+103
+00:07:03,950 --> 00:07:07,140
 Whisper's text comes late
 and has no timing inside it,
 
-95
-00:06:38,940 --> 00:06:42,098
+104
+00:07:07,140 --> 00:07:10,298
 so the highlight comes
 from the letter model.
 
-96
-00:06:42,098 --> 00:06:47,363
+105
+00:07:10,298 --> 00:07:15,563
 A decoder keeps a probability on every letter
 of the du'a: the tracker's idea again,
 
-97
-00:06:47,363 --> 00:06:49,029
+106
+00:07:15,563 --> 00:07:17,229
 at a finer scale.
 
-98
-00:06:49,133 --> 00:06:50,824
+107
+00:07:17,317 --> 00:07:19,008
 Reading on is free.
 
-99
-00:06:50,824 --> 00:06:55,051
+108
+00:07:19,008 --> 00:07:23,234
 Starting the line again costs a
 little, going back a few lines more,
 
-100
-00:06:55,051 --> 00:06:59,590
+109
+00:07:23,234 --> 00:07:27,774
 skipping ahead more still, so it
 takes clear letters to move far.
 
-101
-00:06:59,590 --> 00:07:02,125
+110
+00:07:27,774 --> 00:07:30,309
 Here, the reader goes back two lines.
 
-102
-00:07:08,600 --> 00:07:13,407
+111
+00:07:36,783 --> 00:07:41,590
 A pause makes no letters, and while no
 voice is heard, stray letters cost more,
 
-103
-00:07:13,407 --> 00:07:16,645
+112
+00:07:41,590 --> 00:07:44,828
 so the highlight stays
 on the last word said.
 
-104
-00:07:16,645 --> 00:07:20,746
+113
+00:07:44,828 --> 00:07:48,929
 Talk and a salawat between lines
 have places of their own to go,
 
-105
-00:07:20,746 --> 00:07:25,511
+114
+00:07:48,929 --> 00:07:53,694
 and it enters the next line only
 once it hears that line's words.
 
-106
-00:07:25,517 --> 00:07:31,862
+115
+00:07:53,700 --> 00:08:00,045
 When someone goes back or skips, it
 follows within 3 seconds 84% of the time;
 
-107
-00:07:31,862 --> 00:07:36,830
+116
+00:08:00,045 --> 00:08:05,013
 through pauses, talk and
 salawat, it holds still 91%.
 
-108
-00:07:36,833 --> 00:07:41,253
-All of it runs in the phone's browser,
-so no audio leaves the phone.
+117
+00:08:05,017 --> 00:08:08,798
+All of it runs on the phone
+itself, so no audio leaves it.
 
-109
-00:07:41,253 --> 00:07:45,786
-A letter-model step takes about
-7 milliseconds in Chrome on a desktop,
+118
+00:08:08,798 --> 00:08:13,823
+Whisper takes about a fifth of a second a
+window: every second while it searches,
 
-110
-00:07:45,786 --> 00:07:48,117
-because it reads only the new audio;
+119
+00:08:13,823 --> 00:08:15,936
+every two once it follows.
 
-111
-00:07:48,117 --> 00:07:53,508
-Whisper takes under two seconds a window
-on a phone, so it runs every two.
+120
+00:08:15,936 --> 00:08:21,657
+The letter model reads only the new audio,
+so a step takes under 40 milliseconds.
 
-112
-00:07:54,150 --> 00:07:56,005
+121
+00:08:22,300 --> 00:08:24,155
 So, from the top.
 
-113
-00:07:56,005 --> 00:07:59,757
-Every two seconds, Whisper
-writes down the last six;
+122
+00:08:24,155 --> 00:08:29,151
+Whisper writes down the last 6 seconds;
+the words are matched against every text;
 
-114
-00:07:59,757 --> 00:08:04,087
-the words are matched against
-all 522 texts in milliseconds;
-
-115
-00:08:04,087 --> 00:08:08,916
+123
+00:08:29,151 --> 00:08:33,352
 the tracker names the du'a once
 the matches agree over time.
 
-116
-00:08:08,916 --> 00:08:13,882
+124
+00:08:33,352 --> 00:08:38,318
 Fifty times a second, the letter model
 hears letters, and the decoder places them:
 
-117
-00:08:13,882 --> 00:08:15,875
+125
+00:08:38,318 --> 00:08:40,311
 the line, and the word.
 
-118
-00:08:21,683 --> 00:08:24,569
+126
+00:08:46,200 --> 00:08:49,388
+The same engine now does
+more than follow one du'a.
+
+127
+00:08:49,388 --> 00:08:53,567
+It takes a whole night's a'mal
+as one text, part after part.
+
+128
+00:08:53,567 --> 00:08:57,415
+When a phrase is said several
+times over, it keeps count.
+
+129
+00:08:57,415 --> 00:08:59,899
+And children have a look of their own.
+
+130
+00:09:00,200 --> 00:09:03,086
 It stands on other people's
 work: the reciters,
 
-119
-00:08:24,569 --> 00:08:28,929
+131
+00:09:03,086 --> 00:09:07,446
 the sites that publish their recordings
 and texts, and the open models,
 
-120
-00:08:28,929 --> 00:08:31,064
+132
+00:09:07,446 --> 00:09:09,581
 data and tools on screen.
