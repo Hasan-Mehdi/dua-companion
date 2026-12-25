@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4"><b>Watch the narrated explainer</b></a> (8:36) ·
+  <a href="https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4"><b>Watch the narrated explainer</b></a> (9:18) ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
@@ -70,7 +70,7 @@ many du'as open with words other texts have too.
 
 ![A few heard words are matched against every text; each new word rules texts out, 522 down to 106; a tracker weighs what is left until Du’a Kumayl reaches 100% and the app opens it](media/how.gif)
 
-<sub>From the [explainer film](https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4), made when the library had 522 texts. It has 555 now.</sub>
+<sub>From an earlier cut of the [explainer film](https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4), made when the library had 522 texts. It has 555 now.</sub>
 
 - **Whisper finds the du'a.** Its transcript is matched against every word of every text, and an
   HMM tracker turns the matches and the reader's pace into a probability for each du'a and line.
