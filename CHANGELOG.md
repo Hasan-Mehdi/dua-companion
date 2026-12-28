@@ -4,6 +4,10 @@ Every commit to Dua Companion's private source repository, newest first: the tit
 source repository's `scripts/sync_showcase.py`, which makes one commit here for each one there, with
 its date.
 
+## 2026-12-27
+
+- Texts: Urdu for every line of every text, not shown in the app yet
+
 ## 2026-12-24
 
 - Docs: the store release's papers, the majlis and gathering measurements, the explainer and the demo with today's app
