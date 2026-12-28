@@ -84,6 +84,11 @@ many du'as open with words other texts have too.
 
 ## How it works
 
+<p align="center">
+  <a href="https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4"><img src="media/explainer.png" width="800" alt="The narrated explainer: a recitation goes to two models. Whisper writes its words, which are searched in every text until the tracker names Du'a Kumayl; the letter model hears single letters, and a decoder lights the word being said"></a>
+  <br><a href="https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4"><b>▶ Watch the narrated explainer</b></a> (8:05)
+</p>
+
 ![A few heard words are matched against every text; each new word rules texts out, 522 down to 106; a tracker weighs what is left until Du’a Kumayl reaches 100% and the app opens it](media/how.gif)
 
 <sub>From an earlier cut of the [explainer film](https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4), made when the library had 522 texts. It has 559 now.</sub>
