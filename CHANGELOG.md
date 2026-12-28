@@ -6,6 +6,7 @@ its date.
 
 ## 2026-12-28
 
+- Docs: the README and the evaluation page brought up to date with today's app
 - App: closing the search or a du'a's page no longer freezes the phone for a moment
 
 ## 2026-12-27
