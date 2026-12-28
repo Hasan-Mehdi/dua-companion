@@ -16,61 +16,77 @@
 </p>
 
 <p align="center">
+  <img src="media/home.png" width="200" alt="The home screen: a gold star with a microphone, a calendar button for today, and cards for 126 du'as and 47 ziyarat">
+  <img src="media/following.png" width="200" alt="Dua Tawassul being followed: the word being recited is lit, with its transliteration and English underneath">
+  <img src="media/learn.png" width="200" alt="Learn by heart, in the light look: the first line has been recited from memory and is shown with its English, the second is appearing word by word, the third is still blurred">
+  <img src="media/kids-following.png" width="200" alt="Kids mode: Dua Kumayl followed on a pale blue sky, the line on a white card with a drawn lantern above">
+  <br><sub>The home screen, following, Learn by heart (each word comes into view as it is recited) and kids mode.</sub>
+</p>
+
+<p align="center">
   <a href="https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4"><b>Watch the narrated explainer</b></a> (8:05) ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
 ## What it does
 
-- **Names the du'a** from anywhere in a recitation: 555 du'as, ziyarat, munajat, the surahs of the
-  a'mal, a ruqyah and the adhan; 94% of the time within 10 s of the first words no other text shares
-- **Follows the line and the word**, with Arabic, transliteration and English side by side
+- **Names the du'a** from anywhere in a recitation: 559 du'as, ziyarat, munajat, the Sahifa Sajjadiyya,
+  what is recited after each prayer and through Ramadan, surahs and the adhan; 96% of the time within
+  10 s of the first words no other text shares
+- **Follows the line and the word**, with Arabic, transliteration and English together
 - **Keeps up with real reading:** pauses, repeated lines, going back, skipping, talk or a salawat
-  between lines
-- **Practice mode:** checks a reading line by line and marks the lines left out; the text can stay
-  hidden until you say it
+  between lines; lines and passages said many times are counted
+- **Learn by heart:** read a few lines aloud, then recite them with the words hidden. Each word
+  appears as it is said, what wasn't heard is underlined, and the lines come back on later days
+- **Today and tonight:** a card with what is recited on the day by the Islamic calendar, and the a'mal of
+  six nights and days, such as the nights of Qadr, followed in order as one
 - **Private:** both models run in the phone's browser, or natively in the Android app, so no audio
   leaves the phone
-- **Majlis mode:** one phone drives other phones or a projector through a QR code
-- **Easy to read:** four Arabic typefaces, text size, word or line highlighting, favourites, a kids mode
+- **Majlis mode:** in the browser version, one phone drives other phones or a projector through a QR code
+- **Easy to read:** light and dark, four Arabic typefaces, text size, word or line highlighting,
+  favourites, a kids mode, layouts for tablets and folding phones, the whole app in English or Arabic
 
 ## Results
 
 A scenario bench plays recordings through 24 ways people read (pauses, repeats, going back, talk
-between lines, a big hall, a distant phone…) and scores what the page shows. This is the page as of
-2026-10-07, at a phone's real pace (Whisper every 2 s and shown 1.8 s late, as on a Galaxy Z
-Flip 6): 617 items, 22 h, 55 voices.
+between lines, a big hall, a distant phone…) and scores what the page shows. These are the test
+voices with the models the app has now, measured on 2026-12-24 at a phone's real pace (as on a
+Galaxy Z Flip 6): 559 readings, 20 h, 53 voices.
 
 | voices | on the line | on the word | du'a named ≤10 s\* | jumps per 10 min | wrong du'a shown |
 |---|---:|---:|---:|---:|---:|
-| studio reciters | 89% | 78% | 99% | 1.33 | 0.5% |
-| du'a nights (crowd, PA echo) | 90% | 72% | 100% | 3.46 | 2.2% |
-| uploaded recitations | 89% | 71% | 91% | 2.13 | 0.9% |
-| Mafatih texts | 93% | 80% | 93% | 0.48 | 0.0% |
-| **all** | **91%** | **76%** | **94%** | **1.49** | **0.6%** |
-| server engine, all | 94% | 83% | 99% | 1.70 | 0.5% |
+| studio reciters (2) | 91% | 80% | 99% | 1.33 | 0.4% |
+| du'a nights with a crowd and PA echo (1) | 93% | 76% | 100% | 1.60 | 0.0% |
+| uploaded recitations (44) | 90% | 73% | 93% | 2.26 | 0.7% |
+| Mafatih texts (9) | 95% | 82% | 96% | 0.50 | 0.1% |
+| **all** | **92%** | **78%** | **96%** | **1.30** | **0.3%** |
 
-\* Timed from the first words no other text shares. From the start of reading it's 90% (studio 75%):
+\* Timed from the first words no other text shares. From the start of reading it's 92% (studio 75%):
 many du'as open with words other texts have too.
 
-- **Not every voice is new to the models:** 1.3% of the test time turned out to be recordings used in
-  training, and about 20% comes from uploaders who have some recording in training. The studio
-  reciters and du'a nights have no training recordings.
-- **Read straight through:** 94% on the line, 81% on the word, 0.15 jumps per 10 minutes.
-- **Weakest:** a phone far from the reader (85% on the line), a big hall (88%), readers who jump
-  around the du'a (76%), and du'as the app doesn't have, which are shown as one it does about a
-  third of the time.
-- **An ordinary reader** (35 stretches of my own reading, 34 minutes, at the phone's pace): 73% on
-  the line and 52% on the word. The letter model hears a reader at speaking pace, saying some letters
+- **Not every voice is new to the models:** about 1.3% of the test time turned out to be recordings used
+  in training, and about 20% comes from uploaders who have some recording in training. The studio
+  reciters and du'a nights have no training recordings. The studio and du'a night rows are few voices.
+- **Read straight through:** 96% on the line, 82% on the word, no jumps.
+- **Weakest:** readers who jump around the du'a (78% on the line), a change to another du'a (83%), a
+  salawat between lines (86%), a phone far from the reader (88%) and a big hall (89%). Du'as the app
+  doesn't have are shown as one it does about a quarter of the time.
+- **Many people in a loud room:** 73% on the line in simulated masjids and halls with people talking, 74%
+  in a gathering without a microphone.
+- **An ordinary reader** (45 stretches of my own reading, 44 minutes, also used while tuning): 76% on the
+  line and 55% on the word. The letter model hears a reader at speaking pace, saying some letters
   the way many non-Arab readers do, far worse than a reciter.
-- **Practice mode:** catches 91% of lines left out and every forgotten ending; marks 0.13 read
-  lines per 10 minutes as left out.
+- **Learn by heart**, on recordings its listener was never tuned on: it underlines 0.3% of the words
+  reciters did say, 0.6% of mine and 0.5% of ordinary volunteers', and catches 95%, 72% and 76% of the
+  words left out. A word that is one or two letters off is mostly missed. Nobody learning a text has been
+  measured with it yet.
+- **With larger models on a server**, measured in October: 94% on the line and 83% on the word.
 
 ## How it works
 
 ![A few heard words are matched against every text; each new word rules texts out, 522 down to 106; a tracker weighs what is left until Du’a Kumayl reaches 100% and the app opens it](media/how.gif)
 
-<sub>From an earlier cut of the [explainer film](https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4), made when the library had 522 texts. It has 555 now.</sub>
+<sub>From an earlier cut of the [explainer film](https://hasan-mehdi.github.io/dua-companion/media/explainer.mp4), made when the library had 522 texts. It has 559 now.</sub>
 
 - **Whisper finds the du'a.** Its transcript is matched against every word of every text, and an
   HMM tracker turns the matches and the reader's pace into a probability for each du'a and line.
