@@ -4,6 +4,10 @@ Every commit to Dua Companion's private source repository, newest first: the tit
 source repository's `scripts/sync_showcase.py`, which makes one commit here for each one there, with
 its date.
 
+## 2026-12-28
+
+- App: closing the search or a du'a's page no longer freezes the phone for a moment
+
 ## 2026-12-27
 
 - Texts: the du'as of 27 Rajab and 3 Sha'ban; the Arabic read through and corrected
