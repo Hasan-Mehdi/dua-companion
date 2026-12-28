@@ -16,10 +16,10 @@
 </p>
 
 <p align="center">
-  <img src="media/home.png" width="200" alt="The home screen: a gold star with a microphone, a calendar button for today, and cards for 126 du'as and 47 ziyarat">
-  <img src="media/following.png" width="200" alt="Dua Tawassul being followed: the word being recited is lit, with its transliteration and English underneath">
-  <img src="media/learn.png" width="200" alt="Learn by heart, in the light look: the first line has been recited from memory and is shown with its English, the second is appearing word by word, the third is still blurred">
-  <img src="media/kids-following.png" width="200" alt="Kids mode: Dua Kumayl followed on a pale blue sky, the line on a white card with a drawn lantern above">
+  <img src="media/home.png" width="23%" alt="The home screen: a gold star with a microphone, a calendar button for today, and cards for 126 du'as and 47 ziyarat">
+  <img src="media/following.png" width="23%" alt="Dua Tawassul being followed: the word being recited is lit, with its transliteration and English underneath">
+  <img src="media/learn.png" width="23%" alt="Learn by heart, in the light look: the first line has been recited from memory and is shown with its English, the second is appearing word by word, the third is still blurred">
+  <img src="media/kids-following.png" width="23%" alt="Kids mode: Dua Kumayl followed on a pale blue sky, the line on a white card with a drawn lantern above">
   <br><sub>The home screen, following, Learn by heart (each word comes into view as it is recited) and kids mode.</sub>
 </p>
 
