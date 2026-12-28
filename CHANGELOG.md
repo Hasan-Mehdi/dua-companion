@@ -6,6 +6,7 @@ its date.
 
 ## 2026-12-27
 
+- Texts: the du'as of 27 Rajab and 3 Sha'ban; the Arabic read through and corrected
 - Tests: the ones that run the page on every text make their own copy, so they pass on a fresh checkout
 - Docs: the store papers brought up to date, the shorter explainer, and pictures of today's app
 - App: learn by heart, share a line or report a mistake, layouts for tablets, folds and cover screens, kids mode by day and by night
