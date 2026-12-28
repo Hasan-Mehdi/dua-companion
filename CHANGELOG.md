@@ -6,6 +6,7 @@ its date.
 
 ## 2026-12-27
 
+- App: learn by heart, share a line or report a mistake, layouts for tablets, folds and cover screens, kids mode by day and by night
 - Texts: Urdu for every line of every text, not shown in the app yet
 
 ## 2026-12-24
