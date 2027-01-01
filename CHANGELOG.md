@@ -4,6 +4,10 @@ Every commit to Dua Companion's private source repository, newest first: the tit
 source repository's `scripts/sync_showcase.py`, which makes one commit here for each one there, with
 its date.
 
+## 2027-01-01
+
+- App: a du'a's page begins under its bar and ends with its last line
+
 ## 2026-12-28
 
 - Docs: the README and the evaluation page brought up to date with today's app
