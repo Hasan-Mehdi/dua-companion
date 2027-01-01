@@ -6,6 +6,7 @@ its date.
 
 ## 2027-01-01
 
+- Texts: 3,021 corrections to the Arabic, the readings, the translations and the titles, each checked by a second reader
 - App: a du'a's page begins under its bar and ends with its last line
 
 ## 2026-12-28
