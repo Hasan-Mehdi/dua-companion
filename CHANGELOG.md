@@ -6,6 +6,7 @@ its date.
 
 ## 2027-01-01
 
+- Recognition: scored again before the release, and the decoder's Python brought in line with the page
 - App: a check of every screen, and what it found put right
 - Texts: 3,021 corrections to the Arabic, the readings, the translations and the titles, each checked by a second reader
 - App: a du'a's page begins under its bar and ends with its last line
